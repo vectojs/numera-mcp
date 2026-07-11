@@ -43,8 +43,8 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.29.0",
-    "@vectojs/numera-core": "0.4.0",
-    "@vectojs/numera-xlsx": "0.1.1",
+    "@vectojs/numera-core": "0.5.0",
+    "@vectojs/numera-xlsx": "0.1.2",
     "zod": "4.4.3"
   },
   "devDependencies": {

@@ -6,8 +6,8 @@
       "name": "@vectojs/numera-mcp",
       "dependencies": {
         "@modelcontextprotocol/sdk": "1.29.0",
-        "@vectojs/numera-core": "0.4.0",
-        "@vectojs/numera-xlsx": "0.1.1",
+        "@vectojs/numera-core": "0.5.0",
+        "@vectojs/numera-xlsx": "0.1.2",
         "zod": "4.4.3",
       },
       "devDependencies": {
@@ -271,9 +271,9 @@
 
     "@typescript/typescript-win32-x64": ["@typescript/typescript-win32-x64@7.0.2", "", { "os": "win32", "cpu": "x64" }, "sha512-0BQ3HkAHHlKLSp1qRvf3SUhGpGsDuhB/jgFw75guyqbxJqEaS0Cw/VFO8i2nHglJUzQCRtMMR/IBAKE3ETMC4g=="],
 
-    "@vectojs/numera-core": ["@vectojs/numera-core@0.4.0", "", {}, "sha512-xq/z6gUw3h0QsPU8szJZCv32GzuiiMIJnrc6xDHihf4D+r3E0dIH3fN63gVUizCczuZEuTSgffBqsE7osfXABA=="],
+    "@vectojs/numera-core": ["@vectojs/numera-core@0.5.0", "", {}, "sha512-yZqhN59f9Kre5kkNpBtjRFWvbYFhcpRcHJMx3mPDerWapgbdHmPpsJyuRXxzOx+Sqt7atCpT0VnDmmIxwxWlaQ=="],
 
-    "@vectojs/numera-xlsx": ["@vectojs/numera-xlsx@0.1.1", "", { "dependencies": { "@vectojs/numera-core": "0.4.0", "exceljs": "4.4.0" } }, "sha512-6xasdk8lt4GmRhDY2FuZtACnzwB2AdgfMyAMqzJohPVcr7GzcdRTaHmMF5300NdL75fermHlBq3PnQU+8LT7+g=="],
+    "@vectojs/numera-xlsx": ["@vectojs/numera-xlsx@0.1.2", "", { "dependencies": { "@vectojs/numera-core": "0.5.0", "exceljs": "4.4.0" } }, "sha512-axbq4ZCAYGhKf8n7wGKTwRqtW6xp6ypTL+5a/TrzcbqxJJ/0Uo+9ohhU0XIejdRLWVUeW5lkfPx/YI1IRP7DZg=="],
 
     "accepts": ["accepts@2.0.0", "", { "dependencies": { "mime-types": "^3.0.0", "negotiator": "^1.0.0" } }, "sha512-5cvg6CtKwfgdmVqY1WIiXKc3Q1bkRqGLi+2W/6ao+6Y7gu/RCwRuAhGEzh5B4KlszSuTLgZYuqFqo5bImjNKng=="],
 
