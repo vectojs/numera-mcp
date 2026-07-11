@@ -1,0 +1,16 @@
+name: Feature request
+description: Propose an intention-level local workbook tool or capability.
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    attributes:
+      label: Workbook workflow
+      description: Explain the user outcome rather than a client-specific UI.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Safety and compatibility constraints
+    validations:
+      required: true

@@ -1,0 +1,21 @@
+name: Bug report
+description: Report a reproducible Numera MCP failure.
+title: "bug: "
+labels: ["bug"]
+body:
+  - type: textarea
+    attributes:
+      label: Reproduction
+      description: Use a minimal non-sensitive workbook and redact absolute paths.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Package and client versions
+    validations:
+      required: true
