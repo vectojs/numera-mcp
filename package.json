@@ -42,16 +42,16 @@
     "verify": "bun run format:check && bun run lint && bun test && bun run build && node scripts/stdio-smoke.mjs"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.29.0",
-    "@vectojs/numera-core": "0.4.0",
-    "@vectojs/numera-xlsx": "0.1.1",
+    "@modelcontextprotocol/sdk": "1.30.0",
+    "@vectojs/numera-core": "0.5.0",
+    "@vectojs/numera-xlsx": "0.1.2",
     "zod": "4.4.3"
   },
   "devDependencies": {
-    "@changesets/cli": "2.31.0",
+    "@changesets/cli": "2.31.1",
     "@types/bun": "1.3.14",
-    "oxlint": "1.73.0",
-    "prettier": "3.9.5",
+    "oxlint": "1.76.0",
+    "prettier": "3.9.6",
     "tsup": "8.5.1",
     "typescript": "7.0.2"
   }
